@@ -29,3 +29,9 @@ NestJS, Prisma and PostgreSQL APIs where I practice production patterns: multi-t
 - [HyperDrive API](https://github.com/snackOverflow0/hyperdrive-api): ride-share and delivery logistics engine
 - [TaskOrbit API](https://github.com/snackOverflow0/TaskOrbit-api): multi-tenant project management with RBAC and caching
 - [Backend Engineering Labs](https://github.com/snackOverflow0/nestjs-backend-engineering-journey): my step-by-step labs on NestJS, PostgreSQL, Prisma, Docker and JWT
+
+### Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,ts,js,nextjs,tailwind,vite,nodejs,nestjs,express,prisma,postgres,supabase,redis,docker,vercel,git&perline=8" alt="React, TypeScript, JavaScript, Next.js, Tailwind CSS, Vite, Node.js, NestJS, Express, Prisma, PostgreSQL, Supabase, Redis, Docker, Vercel, Git" />
+</p>
