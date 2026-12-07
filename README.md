@@ -18,3 +18,14 @@ Full-stack developer from La Union, Philippines. I build web apps and back-offic
 - **[Padaan: The Road There](https://github.com/snackOverflow0/padaan)**: commute guide for Region I by jeepney, tricycle, bus and boat. Team GEIST's pitch at the Philippine Startup Challenge XI. [Live](https://padaan.vercel.app)
 - **[Clip Studio](https://github.com/snackOverflow0/clip-studio)**: short-video app to record, publish and watch 30-second clips, with feeds, comments and moderation. Next.js and Supabase. [Live](https://clip-studio-nu.vercel.app)
 - **[StreamFlix](https://github.com/snackOverflow0/StreamFlix_Streaming_Platform)**: streaming platform with separate viewer and admin experiences.
+
+### Backend engineering
+
+NestJS, Prisma and PostgreSQL APIs where I practice production patterns: multi-tenancy, RBAC, JWT with refresh tokens, queues, caching with Redis and rate limiting.
+
+- [WorkFlow Hub API](https://github.com/snackOverflow0/workflow-hub-api): SaaS backend with BullMQ jobs, events and email
+- [Medvantage Core](https://github.com/snackOverflow0/medvantage-core): multi-tenant clinical workflow backend with Redis
+- [FleetPulse API](https://github.com/snackOverflow0/fleetpulse-api): logistics and delivery tracking for companies, hubs and fleets
+- [HyperDrive API](https://github.com/snackOverflow0/hyperdrive-api): ride-share and delivery logistics engine
+- [TaskOrbit API](https://github.com/snackOverflow0/TaskOrbit-api): multi-tenant project management with RBAC and caching
+- [Backend Engineering Labs](https://github.com/snackOverflow0/nestjs-backend-engineering-journey): my step-by-step labs on NestJS, PostgreSQL, Prisma, Docker and JWT
